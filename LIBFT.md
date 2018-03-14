@@ -69,9 +69,9 @@
 ### List functions
 | Function name | Prototype |
 |     :---     |   :---   |
-| [ft_lstnew](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstnew.c) | `t_list *ft_lstnew(void const *content, size_t content_size);` |
-| [ft_lstdelone](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstdelone.c) | `void ft_lstdelone(t_list **alst, void (*del)(void *, size_t));` |
-| [ft_lstdel](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstdel.c) | `void ft_lstdel(t_list **alst, void (*del)(void *, size_t));` |
-| [ft_lstadd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstadd.c) | `void ft_lstadd(t_list **alst, t_list *new);` |
-| [ft_lstiter](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstiter.c) | `void ft_lstiter(t_list *lst, void (*f)(t_list *elem));` |
-| [ft_lstmap](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstmap.c) | `t_list *ft_lstmap(t_list *lst, t_list * (*f)(t_list *elem));` |
+| [ft_lstnew](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/bonus/ft_lstnew.c) | `t_list *ft_lstnew(void const *content, size_t content_size);` |
+| [ft_lstdelone](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/bonus/ft_lstdelone.c) | `void ft_lstdelone(t_list **alst, void (*del)(void *, size_t));` |
+| [ft_lstdel](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/bonus/ft_lstdel.c) | `void ft_lstdel(t_list **alst, void (*del)(void *, size_t));` |
+| [ft_lstadd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/bonus/ft_lstadd.c) | `void ft_lstadd(t_list **alst, t_list *new);` |
+| [ft_lstiter](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/bonus/ft_lstiter.c) | `void ft_lstiter(t_list *lst, void (*f)(t_list *elem));` |
+| [ft_lstmap](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/bonus/ft_lstmap.c) | `t_list *ft_lstmap(t_list *lst, t_list * (*f)(t_list *elem));` |
