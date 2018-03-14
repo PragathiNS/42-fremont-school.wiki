@@ -1,16 +1,17 @@
-# Basic functions
-
-### Memory functions
+### Memory manipulation
 | Function name | Prototype |
 |     :---     |   :---   |
+| [ft_memalloc](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memalloc.c) | `void *ft_memalloc(size_t size);` |
+| [ft_memdel](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memdel.c) | `void ft_memdel(void **ap);` |
 | [ft_memset](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memset.c) | `void *ft_memset(void *b, int c, size_t len);`|
+| [ft_bzero](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_bzero.c) | `void ft_bzero(void *s, size_t n);`|
 | [ft_memcpy](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memcpy.c) | `void *ft_memcpy(void *dst, const void *src, size_t len);` |
 | [ft_memccpy](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memccpy.c) | `void *ft_memccpy(void *dst, const void *src, int c, size_t len);` |
 | [ft_memmove](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memmove.c) | `void *ft_memmove(void *dst, const void *src, size_t len);` |
 | [ft_memchr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memchr.c) | `void *ft_memchr(const void *s, int c, size_t n);` |
 | [ft_memcmp](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_memcmp.c) | `int ft_memcpy(const void *s1, const void *s2, size_t n);` |
 
-### String functions
+### String manipulation
 | Function name | Prototype |
 |     :---     |   :---   |
 | [ft_strcat](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strcat.c) | `char *ft_strcat(char *dest, const char *src);`|
@@ -26,8 +27,23 @@
 | [ft_strnstr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strnstr.c) | `char *ft_strnstr(const char *haystack, const char *needle, size_t len);` |
 | [ft_strrchr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strrchr.c) | `char *ft_strrchr(const char *s, int c);` |
 | [ft_strstr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strstr.c) | `char *ft_strstr(const char *haystack, const char *needle);` |
+| [ft_strclr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strclr.c) | `void ft_strclr(char *s);` |
+| [ft_strdel](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strdel.c) | `void ft_strdel(char **as);` |
+| [ft_strequ](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strequ.c) | `int ft_strequ(char const *s1, char const *s2);` |
+| [ft_striter](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_striter.c) | `void ft_striter(char *s, void (*f)(char *));` |
+| [ft_striteri](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_striteri.c) | `void ft_striteri(char *s, void (*f)(unsigned int, char *));` |
+| [ft_strjoin](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strjoin.c) | `char *ft_strjoin(char const *s1, char const *s2);` |
+| [ft_strmap](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strmap.c) | `char *ft_strmap(char const *s, char (*f)(char));` |
+| [ft_strmapi](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strmapi.c) | `char *ft_strmapi(char const *s, char (*f)(unsigned int, char));` |
+| [ft_strnequ](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strnequ.c) | `int ft_strnequ(char const *s1, char const *s2, size_t n);` |
+| [ft_strnew](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strnew.c) | `char *ft_strnew(size_t size);` |
+| [ft_strsplit](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strsplit.c) | `char **ft_strsplit(char const *s, char c);` |
+| [ft_strsub](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strsub.c) | `char *ft_strsub(char const *s, unsigned int start, size_t len);` |
+| [ft_strtrim](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strtrim.c) | `char *ft_strtrim(char const *s);` |
+| [ft_atoi](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_atoi.c) | `int ft_toupper(const char *str);`|
+| [ft_itoa](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_itoa.c) | `char *ft_itoa(int n);`|
 
-### Other functions
+### C character classification
 | Function name | Prototype |
 |     :---     |   :---   |
 | [ft_isalnum](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_isalnum.c) | `int ft_isalnum(int c);` |
@@ -35,3 +51,27 @@
 | [ft_isascii](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_isascii.c) | `int ft_isascii(int c);` |
 | [ft_isdigit](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_isdigit.c) | `int ft_isdigit(int c);` |
 | [ft_isprint](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_isprint.c) | `int ft_isprint(int c);` |
+| [ft_tolower](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_tolower.c) | `int ft_tolower(int c);` |
+| [ft_toupper](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_toupper.c) | `int ft_toupper(int c);` |
+
+### Input/Output functions
+| Function name | Prototype |
+|     :---     |   :---   |
+| [ft_putchar](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putchar.c) | `void ft_putchar(char c);` |
+| [ft_putchar_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putchar_fd.c) | `void ft_putchar_fd(char c, int fd);` |
+| [ft_putendl](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putendl.c) | `void ft_putendl(char const *s);` |
+| [ft_putendl_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putendl_fd.c) | `void ft_putendl_fd(char const *s, int fd);` |
+| [ft_putnbr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putnbr.c) | `void ft_putnbr(int n);` |
+| [ft_putnbr_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putnbr_fd.c) | `void ft_putnbr_fd(int n, int fd);` |
+| [ft_putstr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putstr.c) | `void ft_putstr(const char *s);` |
+| [ft_putstr_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putstr_fd.c) | `void ft_putstr_fd(const char *s, int fd);` |
+
+### List functions
+| Function name | Prototype |
+|     :---     |   :---   |
+| [ft_lstnew](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstnew.c) | `t_list *ft_lstnew(void const *content, size_t content_size);` |
+| [ft_lstdelone](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstdelone.c) | `void ft_lstdelone(t_list **alst, void (*del)(void *, size_t));` |
+| [ft_lstdel](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstdel.c) | `void ft_lstdel(t_list **alst, void (*del)(void *, size_t));` |
+| [ft_lstadd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstadd.c) | `void ft_lstadd(t_list **alst, t_list *new);` |
+| [ft_lstiter](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstiter.c) | `void ft_lstiter(t_list *lst, void (*f)(t_list *elem));` |
+| [ft_lstmap](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_lstmap.c) | `t_list *ft_lstmap(t_list *lst, t_list * (*f)(t_list *elem));` |
