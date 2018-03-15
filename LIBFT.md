@@ -32,16 +32,16 @@
 | [ft_strequ](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strequ.c) | `int ft_strequ(char const *s1, char const *s2);` | Lexicographical comparison between s1 and s2. If the 2 strings are identical the function returns 1, or 0 otherwise. |
 | [ft_striter](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_striter.c) | `void ft_striter(char *s, void (*f)(char *));` | Applies the function f to each character of the string passed as argument. Each character is passed by address to f to be modified if necessary. |
 | [ft_striteri](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_striteri.c) | `void ft_striteri(char *s, void (*f)(unsigned int, char *));` | Applies the function f to each character of the string given as argument to create a "fresh" new string (with malloc(3)) resulting from the successive applications of f. |
-| [ft_strjoin](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strjoin.c) | `char *ft_strjoin(char const *s1, char const *s2);` |
+| [ft_strjoin](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strjoin.c) | `char *ft_strjoin(char const *s1, char const *s2);` | Allocates (with malloc(3)) and returns a "fresh" string ending with '\0', result of the concatenation of s1 and s2. If the allocation fails the function returns NULL. |
 | [ft_strmap](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strmap.c) | `char *ft_strmap(char const *s, char (*f)(char));` | Applies the function f to each  character of the string given as argument to create a "fresh" new string (with malloc(3)) resulting from the successive applications of f. |
 | [ft_strmapi](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strmapi.c) | `char *ft_strmapi(char const *s, char (*f)(unsigned int, char));` | Applies the function f to each character of the string passed as argument by giving its index as first argument to create a "fresh" new string (with malloc(3)) resulting from the successive applications of f. |
 | [ft_strnequ](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strnequ.c) | `int ft_strnequ(char const *s1, char const *s2, size_t n);` | Lexicographical comparison between s1 and s2 up to n characters or until a '\0' is reached. If the 2 strings are identical, the function returns 1, or 0 otherwise. |
 | [ft_strnew](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strnew.c) | `char *ft_strnew(size_t size);` | Allocates and returns a "fresh" string ending with '\0'. Each character of the string is initialized at '\0'. If the allocation fails the function returns NULL. |
-| [ft_strsplit](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strsplit.c) | `char **ft_strsplit(char const *s, char c);` |
+| [ft_strsplit](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strsplit.c) | `char **ft_strsplit(char const *s, char c);` | Allocates (with malloc(3)) and returns an array of "fresh" strings (all ending with '\0', including the array itself) obtained by splitting s using the character c as a delimiter. If the allocation fails the function returns NULL. Example: ft_strsplit("*hello*fellow***students*", '*') returns the array ["hello", "fellow", "students"]. |
 | [ft_strsub](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strsub.c) | `char *ft_strsub(char const *s, unsigned int start, size_t len);` | Allocates (with malloc(3)) and returns a "fresh" substring from the string given as argument. The substring begins at index start and is of size len. If start and len aren't refering to a valid substring, the behavior is undefined. If the allocation fails, the function returns NULL. |
 | [ft_strtrim](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_strtrim.c) | `char *ft_strtrim(char const *s);` | Allocates (with malloc(3)) and returns a copy of the string given as argument without whitespaces at the beginning or at the end of the string. Will be considered as whitespaces the following characters ' ', '\n' and '\t'. If s has no whitespaces at the beginning or at the end, the function returns a copy of s. If the allocation fails the function returns NULL. |
 | [ft_atoi](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_atoi.c) | `int ft_toupper(const char *str);`|
-| [ft_itoa](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_itoa.c) | `char *ft_itoa(int n);`|
+| [ft_itoa](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_itoa.c) | `char *ft_itoa(int n);`| Allocate (with malloc(3)) and returns a "fresh" string ending with '\0' representing the integer n given as argument. Negative numbers must be supported. If the allocation fails, the function returns NULL. |
 
 ### C character classification
 | Function name | Prototype | Description |
@@ -57,14 +57,14 @@
 ### Input/Output functions
 | Function name | Prototype | Description |
 |     :---     |   :---   |   :---:   |
-| [ft_putchar](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putchar.c) | `void ft_putchar(char c);` |
-| [ft_putchar_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putchar_fd.c) | `void ft_putchar_fd(char c, int fd);` |
-| [ft_putendl](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putendl.c) | `void ft_putendl(char const *s);` |
-| [ft_putendl_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putendl_fd.c) | `void ft_putendl_fd(char const *s, int fd);` |
-| [ft_putnbr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putnbr.c) | `void ft_putnbr(int n);` |
-| [ft_putnbr_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putnbr_fd.c) | `void ft_putnbr_fd(int n, int fd);` |
-| [ft_putstr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putstr.c) | `void ft_putstr(const char *s);` |
-| [ft_putstr_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putstr_fd.c) | `void ft_putstr_fd(const char *s, int fd);` |
+| [ft_putchar](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putchar.c) | `void ft_putchar(char c);` | Outputs the character c to the standard output. |
+| [ft_putchar_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putchar_fd.c) | `void ft_putchar_fd(char c, int fd);` | Outputs the char c to the file descriptor fd. |
+| [ft_putendl](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putendl.c) | `void ft_putendl(char const *s);` | Outputs the string s to the standard output followed by a '\n'. |
+| [ft_putendl_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putendl_fd.c) | `void ft_putendl_fd(char const *s, int fd);` | Outputs the string s to the file descriptor fd followed by a '\n'. |
+| [ft_putnbr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putnbr.c) | `void ft_putnbr(int n);` | Outputs the integer n to the standard output. |
+| [ft_putnbr_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putnbr_fd.c) | `void ft_putnbr_fd(int n, int fd);` | Outputs the integer n to the file descriptor fd. |
+| [ft_putstr](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putstr.c) | `void ft_putstr(const char *s);` | Outputs the string s to the standard output. |
+| [ft_putstr_fd](https://github.com/PragathiNS/42-fremont-school/blob/master/cadet/libft/cFiles/ft_putstr_fd.c) | `void ft_putstr_fd(const char *s, int fd);` | Outputs the string s to the file descriptor fd. |
 
 ### List functions
 | Function name | Prototype | Description |
